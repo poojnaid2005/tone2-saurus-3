@@ -62,3 +62,4 @@ Adopt one habit from day one: save your own initialized patch as a starting temp
 Tone2 Saurus 3 is a product of Tone2, a third-party audio software developer. Product names and trademarks belong to their respective owners. This page is an independent user interview, not official vendor documentation.
 
 <!-- m:c925aaea6d -->
+
